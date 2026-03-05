@@ -729,6 +729,13 @@ main {
 }
 
 /* Single post navigation */
+@media screen and (max-width: 450px) {
+	.wp-block-group:has(>.wp-block-post-navigation-link) {
+		flex-wrap: wrap;
+		justify-content: center;
+	}
+}
+
 .wp-block-post-navigation-link a {
   display: flex;
   gap: 0.75rem;
