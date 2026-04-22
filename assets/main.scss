@@ -643,6 +643,18 @@ main {
     }
   }
 
+	mark {
+    display: flex;
+    line-height: 1;
+    width: fit-content;
+    margin: auto;
+		
+		a {
+				width: 100%;
+				padding: 0 0.2rem;
+		}
+	}
+
 	.gform_wrapper.gravity-theme {
 		.gfield.gfield--width-half {
 			grid-column: span 12;
