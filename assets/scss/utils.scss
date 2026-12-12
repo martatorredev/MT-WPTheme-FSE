@@ -106,4 +106,9 @@
 		filter: brightness(1.2) grayscale(1);
 		opacity: 1;
 	}
+
+	&.normal {
+		filter: none;
+		opacity: 1;
+	}
 }

@@ -84,6 +84,8 @@ select {
   background-color: var(--wp--preset--color--light-gray-100);
   border: 1px solid var(--wp--preset--color--mt-blue);
   color: var(--wp--preset--color--mt-dark-blue);
+  box-shadow: 0 0 0 0 var(--wp--preset--color--mt-green);
+	transition: box-shadow 0.3s;
 }
 input[type=text]:focus,
 input[type=password]:focus,
@@ -96,6 +98,7 @@ textarea:focus,
 select:focus {
   outline: none;
   border-color: var(--wp--preset--color--mt-green);
+  box-shadow: 0 0 0 2px var(--wp--preset--color--mt-green);
 }
 input[type=text]::-moz-placeholder, input[type=password]::-moz-placeholder, input[type=url]::-moz-placeholder, input[type=email]::-moz-placeholder, input[type=tel]::-moz-placeholder, input[type=number]::-moz-placeholder, input[type=search]::-moz-placeholder, textarea::-moz-placeholder, select::-moz-placeholder {
   color: var(--wp--preset--color--dark-gray-500);
@@ -214,6 +217,11 @@ ol.gap-4 {
   gap: 4rem;
 }
 
+.site-footer .wp-block-navigation__container {
+    flex: 1 !important;
+}
+
+
 /* Utils */
 .mx-auto {
 	margin-left: auto !important;
@@ -282,4 +290,9 @@ ol.gap-4 {
 .circle.brigth {
   filter: brightness(1.2) grayscale(1);
   opacity: 1;
+}
+
+.circle.normal{
+  filter:none;
+  opacity:1
 }

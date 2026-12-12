@@ -7,13 +7,7 @@
 
 
 html {
-  @media screen and (max-width: 600px) {
-    font-size: 14px
-  }
 
-  @media screen and (max-width: 500px) {
-    font-size: 13px
-  }
 
   // @media screen and (max-width: 420px) {
   //   font-size: 12px
@@ -282,7 +276,7 @@ button.wp-block-navigation__responsive-container-close {
     .wp-block-column {
       &:nth-child(2) {
         grid-area: photo;
-        padding: 0 3rem 3rem;
+        padding: 0 5rem 4rem;
       }
   
       &:not(:nth-child(2)) {

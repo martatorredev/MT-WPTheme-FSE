@@ -14,7 +14,6 @@ module.exports = {
 		path: path.resolve( __dirname, 'assets/dist' ),
 		filename: '[name].bundle.js',
 	},
-	watch: true,
 	// $ webpack serve
 	/*devServer: {
 		static: {

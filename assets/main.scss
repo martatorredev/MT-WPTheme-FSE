@@ -37,10 +37,13 @@ select {
   background-color: var(--wp--preset--color--light-gray-100);
   border: 1px solid var(--wp--preset--color--mt-blue);
   color: var(--wp--preset--color--mt-dark-blue);
+  box-shadow: 0 0 0 0 var(--wp--preset--color--mt-green);
+  transition: box-shadow 0.3s;
 
 	&:focus {
 		outline: none;
 		border-color: var(--wp--preset--color--mt-green);
+		box-shadow: 0 0 0 2px var(--wp--preset--color--mt-green);
 	}
 
 	&::placeholder {
@@ -291,6 +294,10 @@ main {
 }
 
 .site-footer {
+	ul {
+		text-align: center !important;
+	}
+
 	a.wp-block-navigation-item__content {
 		@include animated-link(white, var(--wp--preset--color--mt-dark-blue), 1.5em);
 	}
@@ -511,8 +518,8 @@ main {
 		}
 	}
 
-	.field_description_below .gfield_consent_description,
-	.gfield_consent_description {
+	.field_description_below .gfield_consent_description.gfield_consent_description,
+	.gfield_consent_description.gfield_consent_description {
 		border: none;
 		font-size: 0.8rem;
 		margin-top: 1rem;
@@ -623,7 +630,7 @@ main {
 
 .sidebar {
 	.has-mt-dark-blue-color a {
-		color: inherit;
+		color: inherit !important;
 	}
 
 	a:not([class]) {

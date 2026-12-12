@@ -469,13 +469,13 @@
 			},
 			"h5": {
 				"typography": {
-					"fontSize": "1rem",
+					"fontSize": "1.25rem",
 					"lineHeight": "var(--wp--custom--typography--line-height--heading)"
 				}
 			},
 			"h6": {
 				"typography": {
-					"fontSize": "1rem",
+					"fontSize": "1.125rem",
 					"lineHeight": "var(--wp--custom--typography--line-height--heading)"
 				}
 			},
