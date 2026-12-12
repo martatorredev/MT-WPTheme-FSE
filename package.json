@@ -2,11 +2,11 @@
   "name": "themes-starter-fse",
   "version": "1.0.0",
   "description": "A WordPress Theme built for Marta's site.",
-  "homepage": "https://github.com/EliezerSPP/martatorre-wp",
-  "author": "EliezerSPP",
+  "homepage": "https://github.com/martatorredev/MT-WPTheme-FSE",
+  "author": "Marta Torre",
   "repository": {
     "type": "git",
-    "url": "https://github.com/EliezerSPP/martatorre-wp"
+    "url": "https://github.com/martatorredev/MT-WPTheme-FSE"
   },
   "scripts": {
     "watch": "webpack"
